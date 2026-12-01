@@ -1,0 +1,59 @@
+# --- OS and editors ---
+.DS_Store
+Thumbs.db
+*~
+*.swp
+.idea/
+.vscode/
+!.vscode/extensions.json
+
+# --- Claude Code: shared skills in .claude/skills are committed, local state is not ---
+.claude/settings.local.json
+.claude/*.local.*
+
+# --- Secrets and venue-specific configuration (Wi-Fi credentials are provisioned at runtime) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# --- Python (Raspberry Pi nodes, tooling) ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Node / web (phone client) ---
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- ESP32 / embedded build output (PlatformIO, ESP-IDF, Arduino) ---
+.pio/
+sdkconfig.old
+managed_components/
+build/
+dist/
+*.bin
+*.elf
+*.map
+
+# --- Disk images and recordings (chimes and filter assets are committed; captured messages are not) ---
+*.img
+*.img.xz
+*.img.gz
+recordings/
+tmp/
+
+# --- Logs ---
+*.log
+logs/
